@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 74" width="840" height="74" fill="none" role="img" aria-label="秋雨梧桐叶落莳 footer">
+  <defs>
+    <linearGradient id="wave-rose" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E092B8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#E092B8" stop-opacity="0.48"/>
+      <stop offset="72%" stop-color="#7FB08C" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7FB08C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave-sage" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7FB08C" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#7FB08C" stop-opacity="0.3"/>
+      <stop offset="68%" stop-color="#E092B8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#E092B8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .quote {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #8B949E;
+      letter-spacing: 1px;
+    }
+    .sign {
+      font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+      font-size: 10px;
+      font-weight: 500;
+      fill: #6E7681;
+      letter-spacing: 2px;
+    }
+  </style>
+
+  <path d="M 40 16 Q 230 3 420 16 T 800 16" stroke="url(#wave-rose)" stroke-width="1.2" fill="none"/>
+  <path d="M 80 18 Q 250 30 420 18 T 760 18" stroke="url(#wave-sage)" stroke-width="0.9" fill="none"/>
+
+  <rect x="417.5" y="14.5" width="5" height="5" rx="1" transform="rotate(45 420 17)" fill="#E092B8" opacity="0.9"/>
+
+  <text x="420" y="45" text-anchor="middle" class="quote">秋雨梧桐叶落莳 · Craft with patience, build with clarity.</text>
+  <text x="420" y="63" text-anchor="middle" class="sign">DYYXS-2007  ·  NATIVE iOS</text>
+</svg>
