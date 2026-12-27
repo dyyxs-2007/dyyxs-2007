@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Profile Stats & Snake
 
 on:
   schedule:
@@ -18,13 +18,25 @@ jobs:
       contents: write
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate custom Bento stats SVGs (Dark & Light)
+        run: python3 .github/scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
       - name: Generate contribution snake SVGs (Custom Rose & Sage Palette)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=b45684&color_dots=f2f0ec,d4e6da,9fc8ac,6ba17d,3d7050
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=e092b8&color_dots=161b22,20382a,335c44,538a68,7fb08c
+            dist/github-snake.svg?palette=github-light&color_snake=#b45684&color_dots=#f2f0ec,#d4e6da,#9fc8ac,#6ba17d,#3d7050&color_dot_border=#e5e0d7
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e092b8&color_dots=#161b22,#20382a,#335c44,#538a68,#7fb08c&color_dot_border=#252c38
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

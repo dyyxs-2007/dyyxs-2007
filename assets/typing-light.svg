@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 32" width="640" height="32" fill="none" role="img" aria-label="iOS Developer · Objective-C &amp; UIKit">
+  <style>
+    .line {
+      font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      font-weight: 500;
+      fill: #B45684;
+      letter-spacing: 0.3px;
+      opacity: 0;
+    }
+    @keyframes cycle1 {
+      0%, 27% { opacity: 1; transform: translateY(0px); }
+      33%, 94% { opacity: 0; transform: translateY(-4px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle2 {
+      0%, 30% { opacity: 0; transform: translateY(4px); }
+      36%, 60% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes cycle3 {
+      0%, 63% { opacity: 0; transform: translateY(4px); }
+      69%, 93% { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .l1 { opacity: 1; animation: cycle1 10.5s ease-in-out infinite; }
+    .l2 { animation: cycle2 10.5s ease-in-out infinite; }
+    .l3 { animation: cycle3 10.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .l1 { animation: none; opacity: 1; }
+      .l2, .l3 { animation: none; opacity: 0; }
+    }
+  </style>
+  <text x="320" y="21" text-anchor="middle" class="line l1">iOS Developer · Objective-C &amp; UIKit</text>
+  <text x="320" y="21" text-anchor="middle" class="line l2">Crafting smooth native interfaces &amp; modular architecture</text>
+  <text x="320" y="21" text-anchor="middle" class="line l3">Building Spotify iOS, EcoBottle &amp; Apple ecosystem notes</text>
+</svg>
