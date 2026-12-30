@@ -18,8 +18,8 @@
 
 <p>
   <a href="https://github.com/dyyxs-2007?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Repositories-161B22?style=flat-square&logo=github&logoColor=E092B8"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Repositories-F5F2EC?style=flat-square&logo=github&logoColor=B45684"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-F5F2EC?style=flat-square&logo=github&logoColor=B45684" /></picture></a>&nbsp;
-  <a href="https://github.com/dyyxs-2007/Spotify"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Featured%20%C2%B7%20Spotify%20iOS-161B22?style=flat-square&logo=apple&logoColor=7FB08C"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Featured%20%C2%B7%20Spotify%20iOS-F5F2EC?style=flat-square&logo=apple&logoColor=3D7050"><img alt="Featured Spotify iOS" src="https://img.shields.io/badge/Featured%20%C2%B7%20Spotify%20iOS-F5F2EC?style=flat-square&logo=apple&logoColor=3D7050" /></picture></a>&nbsp;
-  <a href="https://github.com/dyyxs-2007/Obsidian_QYWT"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Digital%20Garden-161B22?style=flat-square&logo=obsidian&logoColor=E092B8"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Digital%20Garden-F5F2EC?style=flat-square&logo=obsidian&logoColor=B45684"><img alt="Digital Garden" src="https://img.shields.io/badge/Digital%20Garden-F5F2EC?style=flat-square&logo=obsidian&logoColor=B45684" /></picture></a>&nbsp;
+  <a href="https://github.com/dyyxs-2007/EcoBottle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EcoBottle-161B22?style=flat-square&logo=apple&logoColor=7FB08C"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/EcoBottle-F5F2EC?style=flat-square&logo=apple&logoColor=3D7050"><img alt="EcoBottle" src="https://img.shields.io/badge/EcoBottle-F5F2EC?style=flat-square&logo=apple&logoColor=3D7050" /></picture></a>&nbsp;
+  <a href="https://github.com/dyyxs-2007/Obsidian_QYWT"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Notes-161B22?style=flat-square&logo=obsidian&logoColor=E092B8"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Notes-F5F2EC?style=flat-square&logo=obsidian&logoColor=B45684"><img alt="Notes" src="https://img.shields.io/badge/Notes-F5F2EC?style=flat-square&logo=obsidian&logoColor=B45684" /></picture></a>&nbsp;
   <a href="https://github.com/dyyxs-2007?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/followers/dyyxs-2007?label=Followers&style=flat-square&color=161B22&labelColor=1F2631&logo=github&logoColor=7FB08C"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/followers/dyyxs-2007?label=Followers&style=flat-square&color=F5F2EC&labelColor=EAE5DC&logo=github&logoColor=3D7050"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/dyyxs-2007?label=Followers&style=flat-square&color=F5F2EC&labelColor=EAE5DC&logo=github&logoColor=3D7050" /></picture></a>
 </p>
 
@@ -29,16 +29,16 @@
 
 ### `01` · About
 
-专注 **iOS 原生客户端开发**，热衷于用纯代码构建有质感、有呼吸感的界面与清晰的模块化架构。写代码之外，习惯在 Obsidian 里持续沉淀源码阅读笔记与工程思考。
+平时主要做 **iOS 原生开发**（以 Objective-C / UIKit 为主），喜欢把界面交互打磨顺手，把代码结构理清楚。写代码之余，习惯在 Obsidian 里记录学习和源码阅读笔记。
 
 ```objc
 @interface QYWTDeveloper : NSObject
 
 @property (nonatomic, copy) NSString *alias;          // 秋雨梧桐叶落莳
-@property (nonatomic, copy) NSString *focus;          // Native iOS · UIKit · Architecture
-@property (nonatomic, strong) NSArray *stack;         // @[@"ObjC", @"Swift", @"C++", @"TS"]
-@property (nonatomic, copy) NSString *building;       // Spotify iOS & EcoBottle Simulation
-@property (nonatomic, copy) NSString *philosophy;     // Keep code clean, keep UI alive.
+@property (nonatomic, copy) NSString *focus;          // iOS · Objective-C · UIKit
+@property (nonatomic, strong) NSArray *stack;         // @[@"ObjC", @"C", @"C++", @"Swift", @"TS"]
+@property (nonatomic, copy) NSString *building;       // EcoBottle & Spotify iOS
+@property (nonatomic, copy) NSString *notes;          // Obsidian_QYWT
 
 @end
 ```
@@ -51,18 +51,18 @@
   <tr>
     <td width="50%" valign="top">
       <br/>
-      <a href="https://github.com/dyyxs-2007/Spotify"><strong>Spotify</strong></a>
-      &nbsp;<code>Objective-C</code> <code>UIKit</code> <code>Modular</code>
+      <a href="https://github.com/dyyxs-2007/EcoBottle"><strong>EcoBottle</strong></a>
+      &nbsp;<code>Objective-C</code> <code>C</code> <code>SceneKit</code>
       <br/><br/>
-      基于 Objective-C 与 UIKit 纯代码构建的 Spotify 风格 iOS 音乐客户端。采用分层解耦架构、统一主题 Token 与多播播放器观察者机制，配套本地服务端。
+      3D 密闭生态瓶 iOS 模拟应用，结合 C 仿真内核与 SceneKit / Metal 渲染，可以自己配置基质与植物，观察瓶内生态的长期变化。
       <br/><br/>
     </td>
     <td width="50%" valign="top">
       <br/>
-      <a href="https://github.com/dyyxs-2007/EcoBottle"><strong>EcoBottle</strong></a>
-      &nbsp;<code>iOS</code> <code>Simulation</code> <code>Design</code>
+      <a href="https://github.com/dyyxs-2007/Spotify"><strong>Spotify</strong></a>
+      &nbsp;<code>Objective-C</code> <code>UIKit</code>
       <br/><br/>
-      iOS 生态瓶仿真设计项目，模拟封闭微生态的动态运行状态，并对生态瓶的完整生命周期进行可视化监测与交互呈现。
+      基于 Objective-C 和 UIKit 纯代码仿写的 Spotify 风格 iOS 音乐客户端，包含首页、搜索、曲库与播放交互，配套本地服务端。
       <br/><br/>
     </td>
   </tr>
@@ -70,30 +70,30 @@
     <td width="50%" valign="top">
       <br/>
       <a href="https://github.com/dyyxs-2007/WeatherForecast-"><strong>WeatherForecast</strong></a>
-      &nbsp;<code>Objective-C</code> <code>UIKit</code> <code>CocoaPods</code>
+      &nbsp;<code>Objective-C</code> <code>UIKit</code>
       <br/><br/>
-      iOS 原生天气预报客户端实践，关注多城市实时数据管理、干净利落的信息层级排版与流畅的原生交互细节。
+      仿 iOS 原生天气客户端，接入 Open-Meteo 实时气象数据，支持城市搜索、多城市切换和各类天气卡片展示。
       <br/><br/>
     </td>
     <td width="50%" valign="top">
       <br/>
       <a href="https://github.com/dyyxs-2007/Obsidian_QYWT"><strong>Obsidian_QYWT</strong></a>
-      &nbsp;<code>Knowledge</code> <code>Notes</code> <code>Obsidian</code>
+      &nbsp;<code>Obsidian</code> <code>Notes</code>
       <br/><br/>
-      个人技术笔记与源码阅读数字花园，持续记录 iOS 运行时原理、UIKit 架构实践与日常工程复盘。
+      个人技术笔记库，用来记录 iOS 学习过程、源码阅读、算法练习和阶段性项目总结。
       <br/><br/>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><sub><strong>More Repositories</strong> — QQ-Music · 3G-Share · Calculator · SMS (C++)</sub></summary>
+  <summary><sub><strong>More Repositories</strong> — QQ-Music · 3G-Share · Calculator · SMS</sub></summary>
   <br/>
 
-  - **[QQ-Music](https://github.com/dyyxs-2007/QQ-Music)** — Objective-C 音乐客户端界面与交互仿写实践
-  - **[3G-Share](https://github.com/dyyxs-2007/3G-Share)** — Objective-C 社交分享类 iOS 客户端仿写项目
-  - **[Calculator](https://github.com/dyyxs-2007/Calculator)** — iOS 原生计算器布局与运算逻辑实践
-  - **[SMS](https://github.com/dyyxs-2007/SMS)** — C++ 编写的管理系统实践项目
+  - **[QQ-Music](https://github.com/dyyxs-2007/QQ-Music)** — iOS 音乐客户端界面与交互仿写练习
+  - **[3G-Share](https://github.com/dyyxs-2007/3G-Share)** — iOS 社交分享类客户端仿写
+  - **[Calculator](https://github.com/dyyxs-2007/Calculator)** — 支持混合运算与括号嵌套的 iOS 计算器
+  - **[SMS](https://github.com/dyyxs-2007/SMS)** — C++ 控制台学生管理系统
 
 </details>
 
@@ -112,7 +112,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Swift-161B22?style=flat-square&logo=swift&logoColor=E092B8"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Swift-F5F2EC?style=flat-square&logo=swift&logoColor=B45684"><img alt="Swift" src="https://img.shields.io/badge/Swift-F5F2EC?style=flat-square&logo=swift&logoColor=B45684" /></picture>
 </p>
 
-<!-- Languages & Tooling Icons (Self-hosted · Zero srcset truncation · Adaptive Dark / Light Mode) -->
+<!-- Languages & Tooling Icons (Self-hosted · Adaptive Dark / Light Mode) -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
@@ -129,7 +129,7 @@
 
 <div align="center">
 
-<!-- Self-generated Bento Stats & Languages Card (Auto-updated daily via GitHub Actions · Zero 502) -->
+<!-- Self-generated Bento Stats & Languages Card (Auto-updated daily via GitHub Actions) -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dyyxs-2007/dyyxs-2007/output/stats-dark.svg">
@@ -138,7 +138,7 @@
   </picture>
 </p>
 
-<!-- Contribution Snake (Auto-generated daily via GitHub Actions · Custom Rose & Sage Palette) -->
+<!-- Contribution Snake (Auto-generated daily via GitHub Actions) -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dyyxs-2007/dyyxs-2007/output/github-snake-dark.svg">
