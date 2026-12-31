@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 32" width="640" height="32" fill="none" role="img" aria-label="iOS Developer · Objective-C &amp; UIKit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 32" width="640" height="32" fill="none" role="img" aria-label="iOS Developer · Objective-C &amp; Swift">
   <style>
     .line {
       font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -31,7 +31,7 @@
       .l2, .l3 { animation: none; opacity: 0; }
     }
   </style>
-  <text x="320" y="21" text-anchor="middle" class="line l1">iOS Developer · Objective-C &amp; UIKit</text>
-  <text x="320" y="21" text-anchor="middle" class="line l2">Building EcoBottle, Spotify iOS &amp; native apps</text>
+  <text x="320" y="21" text-anchor="middle" class="line l1">iOS Developer · Objective-C &amp; Swift</text>
+  <text x="320" y="21" text-anchor="middle" class="line l2">Building UIAgentProbe, EcoBottle &amp; trip-ios</text>
   <text x="320" y="21" text-anchor="middle" class="line l3">Writing clean code and keeping notes in Obsidian</text>
 </svg>
